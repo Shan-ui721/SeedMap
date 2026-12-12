@@ -35,3 +35,18 @@
 
 ---
 由 ima.copilot 构建
+
+
+## 源码
+
+完整构建源码在 [`src/`](src/) 目录，可下载后自行修改、重新构建：
+
+| 文件 | 说明 |
+|---|---|
+| `engine.js` | 计算引擎（cubiomes 算法 JS 移植） |
+| `template.html` | 页面模板（UI + 交互） |
+| `flat.css` | 扁平风格样式 |
+| `build_both.py` | 构建脚本：`python3 build_both.py` 生成两个版本 |
+| `test_engine.js` / `test_e2e.js` | 回归测试与端到端校验 |
+
+在本地 `src/` 目录下依次运行 `python3 build_both.py`、`node test_engine.js` 即可重新构建并验证。
